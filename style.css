@@ -1,0 +1,88 @@
+body {
+font-family: Arial, sans-serif;
+background-color: pink;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+margin: 0;
+}
+
+.container {
+background-color: white;
+padding: 20px 30px;
+border-radius: 8px;
+width: 400px;
+}
+
+h1 {
+text-align: center;
+color: black;
+}
+
+.form-group {
+margin-bottom: 15px;
+}
+
+.form-group label {
+display: block;
+margin-bottom: 5px;
+font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+
+width: 100%;
+padding: 10px;
+border: 10px solid blue;
+box-sizing: border-box;
+}
+
+.form-group input.invalid-input {
+border-color: orangered;
+}
+
+.form-group input.valid-input {
+border-color: green;
+border: 10px solid;
+}
+
+
+.form-group .error-message {
+display: block;
+color: red;
+font-size: 0.9em;
+margin-top: 5px;
+min-height: 1em;
+}
+
+.form-group small {
+display: block;
+font-size: 0.8em;
+color: gray;
+margin-top: 3px;
+}
+
+button[type="submit"] {
+width: 100%;
+padding: 10px;
+background-color: skyblue;
+color: white;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-size: 16px;
+}
+
+button[type="submit"]:hover {
+background-color: skyblue;
+}
+
+.success-message {
+color: green;
+font-weight: bold;
+text-align: center;
+margin-top: 15px;
+}
