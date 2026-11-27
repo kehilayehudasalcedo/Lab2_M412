@@ -45,8 +45,7 @@ border-color: orangered;
 }
 
 .form-group input.valid-input {
-border-color: green;
-border: 10px solid;
+border: 10px solid green;
 }
 
 
